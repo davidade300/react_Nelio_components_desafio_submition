@@ -1,0 +1,17 @@
+footer {
+  padding: 0 15px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  background-color: var(--dsct-color-bg-secondary);
+  color: var(--dsct-color-bg-primary);
+}
+.dsct-footer-content {
+  display: flex;
+  justify-content: space-between;
+  
+}
+
+.dsct-footer-content address {
+    font-style: italic;
+}

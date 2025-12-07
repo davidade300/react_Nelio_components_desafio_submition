@@ -1,0 +1,10 @@
+.dsct-card-comment {
+  padding: 25px 20px;
+  background-color: var(--dsct-color-bg-primary);
+  color: var(--dsct-color-bg-secondary);
+  border-radius: 12px;
+  margin: 20px 0;
+  border: 1px solid var(--dsct-color-bg-secondary);
+}
+
+

@@ -1,0 +1,13 @@
+#comments {
+  padding: 20px 15px;
+  background-color: var( --dsct-color-bg-quaternary);
+
+}
+
+#comments h2 {
+  text-align: center;
+  font-size: 32px;
+  color: var(--dsct-color-font-tertiary);
+  margin-bottom: 20px;
+}
+

@@ -1,0 +1,66 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap");
+
+:root {
+  --dsct-color-bg-primary: #fff;
+  --dsct-color-bg-secondary: #3c9af0;
+  --dsct-color-bg-tertiary: #d9d9d9;
+  --dsct-color-bg-quaternary: #c8c8c8;
+
+  --dsct-color-font-primary: #000;
+  --dsct-color-font-secondary: #585858;
+  --dsct-color-font-tertiary: #5e5e5e;
+  --dsct-color-font-quaternary: #050303;
+  --dsct-color-font-quinternary: #050303;
+
+  --dsct-color-font-placeholder: #a7a7a7;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins";
+}
+
+a,
+a:hover {
+  text-decoration: none;
+  color: unset;
+}
+
+html,
+body {
+  background-color: var(--dsct-color-bg-primary);
+}
+
+.dsct-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.dsct-container h1 {
+  color: var(--dsct-color-bg-primary);
+  font-size: 24px;
+}
+
+.dsct-container h2 {
+  font-size: 32px;
+}
+
+@media (max-width: 320px) {
+  .dsct-container h1 {
+    font-size: 20px;
+  }
+
+  .dsct-container h2 {
+    font-size: 20px;
+  }
+
+ 
+
+  .dsct-footer-content {
+    display: block;
+    flex-direction: column;
+  }
+}
